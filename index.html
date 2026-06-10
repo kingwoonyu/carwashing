@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Car Wash Equipment Library | Car Wash Gun Skins · Limited Edition Collection</title>
     <!-- 引入Google Fonts提升现代感 -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Font Awesome 6 免费图标库 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
@@ -39,7 +39,7 @@
             padding: 0 28px;
         }
 
-        /* ========= BANNER 区域 (高端大气 + 微动效) ========= */
+        /* ========= BANNER 区域 ========= */
         .hero {
             position: relative;
             width: 100%;
@@ -49,7 +49,6 @@
             margin-top: 20px;
             box-shadow: 0 25px 40px -15px rgba(0, 0, 0, 0.6);
             transition: transform 0.3s ease;
-            cursor: pointer;
         }
         .hero:hover {
             transform: translateY(-3px);
@@ -83,7 +82,6 @@
         .hero-overlay p {
             font-size: 1.1rem;
             opacity: 0.85;
-            font-weight: 400;
         }
 
         /* 页面标题区 */
@@ -107,13 +105,12 @@
             border-radius: 60px;
             font-size: 0.85rem;
             font-weight: 500;
-            letter-spacing: 0.4px;
             margin-bottom: 18px;
             display: inline-block;
             border: 1px solid rgba(255,255,255,0.12);
         }
 
-        /* 商品网格 - 响应式一行4~5个卡片 */
+        /* 商品网格 */
         .products-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
@@ -121,7 +118,7 @@
             margin-bottom: 80px;
         }
 
-        /* 商品卡片 高级玻璃质感 + 悬停动画 */
+        /* 商品卡片 */
         .product-card {
             background: rgba(18, 22, 30, 0.7);
             backdrop-filter: blur(3px);
@@ -130,7 +127,6 @@
             border: 1px solid rgba(255, 255, 255, 0.08);
             transition: all 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1);
             box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.4);
-            position: relative;
         }
         .product-card:hover {
             transform: translateY(-8px) scale(1.01);
@@ -139,7 +135,6 @@
             background: rgba(24, 30, 40, 0.9);
         }
 
-        /* 图片容器 */
         .card-img {
             width: 100%;
             aspect-ratio: 1 / 0.9;
@@ -148,7 +143,6 @@
             align-items: center;
             justify-content: center;
             padding: 20px;
-            transition: all 0.3s;
         }
         .card-img img {
             max-width: 100%;
@@ -161,7 +155,6 @@
             transform: scale(1.05);
         }
 
-        /* 商品信息区域 */
         .card-info {
             padding: 20px 20px 24px;
             border-top: 1px solid rgba(255,255,255,0.05);
@@ -169,11 +162,7 @@
         .product-title {
             font-size: 1.2rem;
             font-weight: 600;
-            letter-spacing: -0.2px;
             margin-bottom: 6px;
-            white-space: nowrap;
-            overflow-x: auto;
-            scrollbar-width: thin;
         }
         .product-price {
             font-size: 1.65rem;
@@ -189,91 +178,127 @@
             font-weight: 500;
             color: #9ca3af;
         }
-        /* PayPal 按钮容器样式 */
         .paypal-btn-container {
             margin-top: 6px;
             min-height: 48px;
             width: 100%;
         }
 
-        /* 占位效果 */
-        .paypal-placeholder {
-            background: rgba(255,255,255,0.05);
-            border-radius: 48px;
-            height: 44px;
-            width: 100%;
-            animation: pulse 1.2s infinite;
-        }
-        @keyframes pulse {
-            0% { opacity: 0.4; }
-            50% { opacity: 0.8; }
-            100% { opacity: 0.4; }
+        /* ========= 右侧悬浮按钮组 - 固定在右侧，随页面滚动固定 ========= */
+        .social-float-group {
+            position: fixed;
+            bottom: 20%;
+            right: 20px;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
         }
 
-        /* 右侧悬浮WhatsApp按钮 + 弹出图片 (高端定制) */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 32px;
-            right: 32px;
-            z-index: 1000;
-            cursor: pointer;
-            transition: all 0.25s ease;
-        }
-        .whatsapp-btn {
-            background: #25D366;
-            width: 64px;
-            height: 64px;
+        .float-btn {
+            width: 56px;
+            height: 56px;
             border-radius: 50%;
-            display: flex;
+            display: flex !important;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
-            transition: transform 0.2s, box-shadow 0.2s;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            position: relative;
+            text-decoration: none;
+        }
+        .float-btn i {
+            font-size: 1.8rem;
             color: white;
-            font-size: 2.2rem;
         }
-        .whatsapp-float:hover .whatsapp-btn {
+        .float-btn:hover {
             transform: scale(1.07);
-            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.7);
-            background: #20b859;
         }
+
+        /* WhatsApp 按钮 */
+        .btn-wa {
+            background: #25D366;
+        }
+        .btn-wa:hover {
+            background: #20b859;
+            box-shadow: 0 12px 28px rgba(37, 211, 102, 0.5);
+        }
+
+        /* TikTok 按钮 */
+        .btn-tiktok {
+            background: linear-gradient(135deg, #010101 0%, #1a1a2e 100%);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .btn-tiktok:hover {
+            background: #000000;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+            border-color: #fe2c55;
+        }
+
+        /* YouTube 按钮 */
+        .btn-yt {
+            background: #FF0000;
+        }
+        .btn-yt:hover {
+            background: #cc0000;
+            box-shadow: 0 12px 28px rgba(255, 0, 0, 0.45);
+        }
+
         /* 悬浮弹出图片层 */
         .hover-popimg {
             position: absolute;
-            bottom: 80px;
-            right: 20px;
+            bottom: 70px;
+            right: 10px;
             background: #0f121b;
-            border-radius: 26px;
-            padding: 12px;
-            box-shadow: 0 25px 40px -8px black;
+            border-radius: 24px;
+            padding: 10px;
+            box-shadow: 0 20px 35px -8px black;
             border: 1px solid rgba(250,204,21,0.5);
             opacity: 0;
             visibility: hidden;
             transition: all 0.2s ease;
             pointer-events: none;
             transform: translateY(12px);
-            width: 200px;
-            z-index: 1001;
+            width: 180px;
         }
         .hover-popimg img {
             width: 100%;
-            border-radius: 18px;
+            border-radius: 16px;
             display: block;
-            background: #fff2;
         }
-        .whatsapp-float:hover .hover-popimg {
+        .btn-wa:hover .hover-popimg {
             opacity: 1;
             visibility: visible;
             transform: translateY(0);
         }
 
-        /* 响应式优化 */
-        @media (max-width: 1200px) {
-            .products-grid {
-                gap: 24px;
-                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            }
+        /* Tooltip提示 */
+        .simple-tooltip {
+            position: absolute;
+            right: 70px;
+            background: rgba(0,0,0,0.75);
+            backdrop-filter: blur(8px);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.2s, transform 0.2s;
+            transform: translateX(10px);
+            pointer-events: none;
+            border: 1px solid rgba(255,255,255,0.2);
         }
+        .float-btn:hover .simple-tooltip {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(0);
+        }
+
         @media (max-width: 768px) {
             .container {
                 padding: 0 18px;
@@ -284,22 +309,29 @@
             }
             .product-title {
                 font-size: 1rem;
-                white-space: normal;
-                overflow: visible;
             }
             .product-price {
                 font-size: 1.35rem;
             }
-            .whatsapp-btn {
-                width: 52px;
-                height: 52px;
-                font-size: 1.8rem;
+            .float-btn {
+                width: 48px;
+                height: 48px;
+            }
+            .float-btn i {
+                font-size: 1.5rem;
             }
             .hero-overlay h1 {
                 font-size: 1.9rem;
             }
-            .hero-overlay {
-                padding: 20px 24px;
+            .social-float-group {
+                right: 15px;
+                bottom: 15%;
+                gap: 12px;
+            }
+            .simple-tooltip {
+                right: 60px;
+                font-size: 0.7rem;
+                white-space: nowrap;
             }
         }
 
@@ -319,9 +351,9 @@
 <body>
 
 <div class="container">
-    <!-- Banner 区 (最新表格图床) -->
+    <!-- Banner 区 -->
     <div class="hero">
-        <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTd1qKUr_QOpQlblCy2-WoH_aNyl00QACkCsAAm2ESVULmTbxoJNtJTsE.png" 
+        <img src="https://img.cdn1.vip/i/6a2966f4b347e_1781098228.webp" 
              alt="Car Wash Equipment Warehouse Main Visual" 
              onerror="this.onerror=null;this.src='https://placehold.co/1600x420/1a1e2a/FACC15?text=Elite+Armory+Banner';">
         <div class="hero-overlay">
@@ -331,7 +363,7 @@
     </div>
 
     <div class="section-header">
-        <div class="badge"><i class="fas fa-fire-flame" style="margin-right: 8px;"></i> New Season Skin Library</div>
+        <div class="badge"><i class="fas fa-fire-flame"></i> New Season Skin Library</div>
         <h2>✨ Rare car wash gun skin ✨</h2>
         <p style="margin-top: 14px;">Full range of high-precision skins | Instant delivery | Secure checkout</p>
     </div>
@@ -344,15 +376,28 @@
     </div>
 </div>
 
-<!-- 右侧 WhatsApp 悬浮按钮 + 弹出图 (已根据新表格更换) -->
-<div class="whatsapp-float">
-    <div class="whatsapp-btn">
+<!-- ========= 右侧悬浮按钮组 (WhatsApp + TikTok + YouTube) - 固定在右侧 ========= -->
+<div class="social-float-group">
+    <!-- WhatsApp 按钮 -->
+    <div class="float-btn btn-wa" id="whatsappBtn">
         <i class="fab fa-whatsapp"></i>
+        <div class="hover-popimg">
+            <img src="https://img.cdn1.vip/i/6a2969b29e29a_1781098930.webp" 
+                 alt="Contact Customer Service Pop-up"
+                 onerror="this.src='https://placehold.co/180x180/25D366/white?text=WhatsApp+Support'">
+        </div>
     </div>
-    <div class="hover-popimg">
-        <img src="https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTeFqKUs-CMH_cm2lCZkYCthS35FInwAClSsAAm2ESVW61TgX34T-mTsE.png" 
-             alt="Contact Customer Service Pop-up"
-             onerror="this.src='https://placehold.co/200x200/25D366/white?text=WhatsApp+24/7'">
+
+    <!-- TikTok 按钮 -->
+    <div class="float-btn btn-tiktok" id="tiktokBtn">
+        <i class="fab fa-tiktok"></i>
+        <div class="simple-tooltip">Scribe TikTok</div>
+    </div>
+
+    <!-- YouTube 按钮 -->
+    <div class="float-btn btn-yt" id="youtubeBtn">
+        <i class="fab fa-youtube"></i>
+        <div class="simple-tooltip">Scribe YouTube</div>
     </div>
 </div>
 
@@ -362,48 +407,45 @@
 </footer>
 
 <script>
-    // --------------------------------------------------------------
-    // 根据最新“新建 XLSX 工作表.xlsx”内所有商品数据完整提取 (37款皮肤)
-    // 包含: 商品图床, 商品名称, 价格(USD), hostedButtonId (从paypal接口代码中提取)
-    // --------------------------------------------------------------
+    // 商品数据 (37款皮肤)
     const productsData = [
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS4RqKSJOsyWSpv6dZxrVmJ72kmclHAACaygAAm2ESVXy72E1_HjoYjsE.png", name: "M416 - Red Skull", price: 72, hostedButtonId: "BCNXAWPUZS29U" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS4pqKSJ4Vv_D4JjhcojcrNPf89u57AACcSgAAm2ESVU_QmXe-uvXVDsE.png", name: "M416 - Red Graffiti", price: 59, hostedButtonId: "KQF6GKRAW3ZT8" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS4xqKSKCLXnekJlV6F1s2FnWmnjgLAACcygAAm2ESVU6cRquxER2XTsE.png", name: "M416 - Blue Graffiti", price: 59, hostedButtonId: "4EU5FFD6VH4EW" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS4lqKSJ0y94VKUdlWI9mKI2BWMXrdQACcCgAAm2ESVXx6JBnQF-cujsE.png", name: "Mini MP5 - Clown", price: 49, hostedButtonId: "M9NGVE4Y4YSC6" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS5BqKSKRP6wQCKKvMG4j-pqILhKQXgACeigAAm2ESVXeFL_rPMXgVzsE.png", name: "Mini MP5 - Pink", price: 49, hostedButtonId: "DMERBV7BGNLJC" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS5FqKSKVKgoNQxRy6ubnvS-gN70zFAACeygAAm2ESVV6L0cpYDdP5TsE.png", name: "Mini MP5 - Green & White", price: 49, hostedButtonId: "KDZYHUGREMWFS" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS5JqKSKZBHUD4wsK44YAAX1uwszEXe8AAnwoAAJthElVNBh-nLmGocs7BA.png", name: "Mini MP5 - Red & White", price: 49, hostedButtonId: "FX64YKYBUG3VU" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS41qKSKGqvFsQCAdnDqVS9tk3eBDuwACdigAAm2ESVXG4ste_TLceDsE.png", name: "MP5 - Purple Graffiti", price: 57, hostedButtonId: "BRV2JUFYXNDAQ" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS45qKSKKzUXikdUZ4dbETEOMnNmsDwACdygAAm2ESVVmElcE8TgwLTsE.png", name: "MP5 - Yellow Clown", price: 57, hostedButtonId: "CV45M3DAX4ADC" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVS49qKSKORL5vNPVcBp_DDgELIrm-uAACeSgAAm2ESVU969m6rrUlsjsE.png", name: "MP5 - Red Graffiti", price: 57, hostedButtonId: "GKXZ7HE563ZX6" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTaNqKUauyE3uTti0BwH5c8O4DuOPRQACQysAAm2ESVW0KavEuYt3RzsE.png", name: "Golden TEC9", price: 72, hostedButtonId: "49Y5PX8SBTPEG" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTaRqKUbcmKI3EbRW39VAFcXRK1Yf_AACRCsAAm2ESVVrhzQjPSmnzzsE.png", name: "AK47 - Blue Graffiti", price: 72, hostedButtonId: "VLU9WLTG63CJE" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTaZqKUcAAf3dPlHUQ-KxjQv6L-AMbrAAAkYrAAJthElVb6_FWTNyjm87BA.png", name: "MP9 - Classic Paint", price: 54, hostedButtonId: "VNPXEBCXTBKGE" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTadqKUcrjXieo5t_5iIJI_ulFLsSywACRysAAm2ESVVsYKoZVt2RBjsE.png", name: "ARP9 - Blue Gradient", price: 72, hostedButtonId: "MYZJ75HRK2KQ4" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTalqKUdGjlutt5_8aFiXKhQ0lTyKTwACSSsAAm2ESVWvNRFJKuKnjzsE.png", name: "M249 - Capybara", price: 72, hostedButtonId: "QW6KCHYSDYHWN" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTapqKUda301DtMdwOQ01DYXGR0YAAawAAkorAAJthElVVhh46CB5N_M7BA.jpg", name: "Camouflage AWM", price: 76, hostedButtonId: "ZCB8HF5Y2K9CS" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTa1qKUdzqvIVydpSoVs0YDI2ItPb6AACTSsAAm2ESVX49RnWl-D1IjsE.png", name: "Silver TEC9", price: 72, hostedButtonId: "BVXSLJLXDT9LA" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTa9qKUeU6yEsiJignQpwtxWONBQIYAACUCsAAm2ESVUovVwEOtxSOTsE.png", name: "Type 95 - Chameleon", price: 65, hostedButtonId: "FATUPDXVCUFUL" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTbBqKUeragJUrNAD8ILla33IkIJKwQACUSsAAm2ESVWXd-XzS-SbtjsE.png", name: "Type 95 - Carbon Fiber", price: 65, hostedButtonId: "8MG9NCUHYGYJC" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTbFqKUfCxa9lwmtYU4pK9eboSngN1AACUisAAm2ESVUDNbESSy2iVTsE.png", name: "M249 - Ice & Fire", price: 72, hostedButtonId: "B7DYWNCE3WTCY" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTbhqKUhmUKfh1OwUv269ZVUkcecQJwACYCsAAm2ESVXOG8sGfC2WljsE.png", name: "Future Warrior MP9", price: 54, hostedButtonId: "D6NYBZBC9348G" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTbdqKUhUATqkBMl3S41deJxG_yjvEQACXSsAAm2ESVV9L35sQK3YtDsE.jpg", name: "Original AWM", price: 76, hostedButtonId: "TXSCPYXL9VZEW" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTb1qKUiDx0Bfur0HFd_mEcMao7XcFgACZisAAm2ESVVtnZ__NBljAzsE.png", name: "ARP9 - Ghost Rider", price: 72, hostedButtonId: "42S8Q697URYXL" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTb9qKUidhH1BW5Mq869wExoNtjSa5gACaCsAAm2ESVXmP50_bv-IATsE.png", name: "Type 95 - Sand Color", price: 65, hostedButtonId: "PA58KMM59HTSL" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTdJqKUqUAAH3eR_NVQABvuMUtkbFBObBAAKEKwACbYRJVSW9vSUbfxPQOwQ.png", name: "Purple Gradient ARP9", price: 72, hostedButtonId: "C7AY5WRLZG4VA" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTcJqKUjRlBNvXeipxdAmVbthwRSIiwACbCsAAm2ESVUxO-G1fOxCRjsE.png", name: "AK47 - Gold", price: 72, hostedButtonId: "XM2K847DAA4QN" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTcNqKUjhVda-97WisajTGaTYQN55OQACbSsAAm2ESVVFJNor58DeRjsE.png", name: "AK47 - Pink", price: 55, hostedButtonId: "MNVPR8NWH8WW8" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTcRqKUj06eIj9cLzSDDWuDB_RkPQBAACbysAAm2ESVUwYFHpuFcmATsE.png", name: "Spray Warrior ARP9", price: 72, hostedButtonId: "8H3AZPD9GPLKY" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTcVqKUkFQCSSJGlxAyOuSo4JdB1QrgACcSsAAm2ESVUBAzGwfJbaVTsE.png", name: "Transparent SLR", price: 72, hostedButtonId: "PBJ8GNCBDTZ2G" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTcZqKUkKQIWPAUZ2EQgfSQKDKnWSnAACcisAAm2ESVXWwdIxa31uCjsE.png", name: "Black Transparent SLR", price: 72, hostedButtonId: "ZVHKDKFYRA6Q2" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTcFqKUi5Z0nOgQsEwhx_xXQiOnjmCgACaisAAm2ESVU3JZvc2KXEPDsE.png", name: "Poker Lady ARP9", price: 72, hostedButtonId: "2J72Q546AB3PL" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTdBqKUp1UKuzH9tsNOkIMrCNZoVrPQACgisAAm2ESVUTdwa_vS3a2DsE.png", name: "Galil - Gray", price: 72, hostedButtonId: "B468ZEK38MGBJ" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTc9qKUpxIxMiVm9M2E6qGo7jg3NrUgACgSsAAm2ESVWwsy4nRw5HdDsE.png", name: "Galil - Black", price: 72, hostedButtonId: "YU3YYV2FVYJG4" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTdlqKUrJjUyd_XmmKng1JTIzqilqaQACiysAAm2ESVVky16H9FyMbzsE.png", name: "Red Skull M416", price: 72, hostedButtonId: "S3N7A5GDJFNVG" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTdVqKUq7JqjFfnh7GnOe0l378qTAFQAChysAAm2ESVWwU1fJ-YUtMzsE.png", name: "MP9 - Star Messenger", price: 62, hostedButtonId: "ZGGPNLZEPM3SS" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTdhqKUrF1QABZfsrDMK-o4SgyzkJxr4AAoorAAJthElV6wPWn8Evydk7BA.png", name: "Blue Skull M416", price: 72, hostedButtonId: "AW2YWBNQA5VSW" },
-        { img: "https://img.remit.ee/api/file/BQACAgUAAyEGAASHRsPbAAEVTddqKUrBeuW4a6gEcWh1wybSt-4qTgACiSsAAm2ESVWp_gnVMfWjRzsE.png", name: "Pink M416", price: 72, hostedButtonId: "8FAVZV5BT67TS" }
+        { img: "https://img.cdn1.vip/i/6a295f2160772_1781096225.webp", name: "M416 - Red Skull", price: 72, hostedButtonId: "BCNXAWPUZS29U" },
+        { img: "https://img.cdn1.vip/i/6a295f48c8a19_1781096264.webp", name: "M416 - Red Graffiti", price: 59, hostedButtonId: "KQF6GKRAW3ZT8" },
+        { img: "https://img.cdn1.vip/i/6a295f5cbe3d6_1781096284.webp", name: "M416 - Blue Graffiti", price: 59, hostedButtonId: "4EU5FFD6VH4EW" },
+        { img: "https://img.cdn1.vip/i/6a295fbfaad85_1781096383.webp", name: "Mini MP5 - Clown", price: 49, hostedButtonId: "M9NGVE4Y4YSC6" },
+        { img: "https://img.cdn1.vip/i/6a295fd60ceaf_1781096406.webp", name: "Mini MP5 - Pink", price: 49, hostedButtonId: "DMERBV7BGNLJC" },
+        { img: "https://img.cdn1.vip/i/6a295fe9d5d33_1781096425.webp", name: "Mini MP5 - Green & White", price: 49, hostedButtonId: "KDZYHUGREMWFS" },
+        { img: "https://img.cdn1.vip/i/6a295ffaa93e5_1781096442.webp", name: "Mini MP5 - Red & White", price: 49, hostedButtonId: "FX64YKYBUG3VU" },
+        { img: "https://img.cdn1.vip/i/6a2960191e8ea_1781096473.webp", name: "MP5 - Purple Graffiti", price: 57, hostedButtonId: "BRV2JUFYXNDAQ" },
+        { img: "https://img.cdn1.vip/i/6a29602ae0307_1781096490.webp", name: "MP5 - Yellow Clown", price: 57, hostedButtonId: "CV45M3DAX4ADC" },
+        { img: "https://img.cdn1.vip/i/6a296042c06e9_1781096514.webp", name: "MP5 - Red Graffiti", price: 57, hostedButtonId: "GKXZ7HE563ZX6" },
+        { img: "https://img.cdn1.vip/i/6a2960a46aa89_1781096612.webp", name: "Golden TEC9", price: 72, hostedButtonId: "49Y5PX8SBTPEG" },
+        { img: "https://img.cdn1.vip/i/6a2960b806156_1781096632.webp", name: "AK47 - Blue Graffiti", price: 72, hostedButtonId: "VLU9WLTG63CJE" },
+        { img: "https://img.cdn1.vip/i/6a2960ce90015_1781096654.webp", name: "MP9 - Classic Paint", price: 54, hostedButtonId: "VNPXEBCXTBKGE" },
+        { img: "https://img.cdn1.vip/i/6a2960e3b7177_1781096675.webp", name: "ARP9 - Blue Gradient", price: 72, hostedButtonId: "MYZJ75HRK2KQ4" },
+        { img: "https://img.cdn1.vip/i/6a2960f9f18c6_1781096697.webp", name: "M249 - Capybara", price: 72, hostedButtonId: "QW6KCHYSDYHWN" },
+        { img: "https://img.cdn1.vip/i/6a29610f7164a_1781096719.webp", name: "Camouflage AWM", price: 76, hostedButtonId: "ZCB8HF5Y2K9CS" },
+        { img: "https://img.cdn1.vip/i/6a2961280b5c4_1781096744.webp", name: "Silver TEC9", price: 72, hostedButtonId: "BVXSLJLXDT9LA" },
+        { img: "https://img.cdn1.vip/i/6a29613bbccd2_1781096763.webp", name: "Type 95 - Chameleon", price: 65, hostedButtonId: "FATUPDXVCUFUL" },
+        { img: "https://img.cdn1.vip/i/6a29618b752ce_1781096843.webp", name: "Type 95 - Carbon Fiber", price: 65, hostedButtonId: "8MG9NCUHYGYJC" },
+        { img: "https://img.cdn1.vip/i/6a2961ac19909_1781096876.webp", name: "M249 - Ice & Fire", price: 72, hostedButtonId: "B7DYWNCE3WTCY" },
+        { img: "https://img.cdn1.vip/i/6a2961c737bf4_1781096903.webp", name: "Future Warrior MP9", price: 54, hostedButtonId: "D6NYBZBC9348G" },
+        { img: "https://img.cdn1.vip/i/6a2961d604b77_1781096918.webp", name: "Original AWM", price: 76, hostedButtonId: "TXSCPYXL9VZEW" },
+        { img: "https://img.cdn1.vip/i/6a2961e955217_1781096937.webp", name: "ARP9 - Ghost Rider", price: 72, hostedButtonId: "42S8Q697URYXL" },
+        { img: "https://img.cdn1.vip/i/6a2961f9814e6_1781096953.webp", name: "Type 95 - Sand Color", price: 65, hostedButtonId: "PA58KMM59HTSL" },
+        { img: "https://img.cdn1.vip/i/6a29620cd87ce_1781096972.webp", name: "Purple Gradient ARP9", price: 72, hostedButtonId: "C7AY5WRLZG4VA" },
+        { img: "https://img.cdn1.vip/i/6a29621c47104_1781096988.webp", name: "AK47 - Gold", price: 72, hostedButtonId: "XM2K847DAA4QN" },
+        { img: "https://img.cdn1.vip/i/6a29622ac1063_1781097002.webp", name: "AK47 - Pink", price: 55, hostedButtonId: "MNVPR8NWH8WW8" },
+        { img: "https://img.cdn1.vip/i/6a29626737d3f_1781097063.webp", name: "Spray Warrior ARP9", price: 72, hostedButtonId: "8H3AZPD9GPLKY" },
+        { img: "https://img.cdn1.vip/i/6a2962781b286_1781097080.webp", name: "Transparent SLR", price: 72, hostedButtonId: "PBJ8GNCBDTZ2G" },
+        { img: "https://img.cdn1.vip/i/6a2962887ac2b_1781097096.webp", name: "Black Transparent SLR", price: 72, hostedButtonId: "ZVHKDKFYRA6Q2" },
+        { img: "https://img.cdn1.vip/i/6a29629980cb5_1781097113.webp", name: "Poker Lady ARP9", price: 72, hostedButtonId: "2J72Q546AB3PL" },
+        { img: "https://img.cdn1.vip/i/6a2962b143be2_1781097137.webp", name: "Galil - Gray", price: 72, hostedButtonId: "B468ZEK38MGBJ" },
+        { img: "https://img.cdn1.vip/i/6a2962b0a0c6d_1781097136.webp", name: "Galil - Black", price: 72, hostedButtonId: "YU3YYV2FVYJG4" },
+        { img: "https://img.cdn1.vip/i/6a29631a3043a_1781097242.webp", name: "Red Skull M416", price: 72, hostedButtonId: "S3N7A5GDJFNVG" },
+        { img: "https://img.cdn1.vip/i/6a29636ed6ae6_1781097326.webp", name: "MP9 - Star Messenger", price: 62, hostedButtonId: "ZGGPNLZEPM3SS" },
+        { img: "https://img.cdn1.vip/i/6a296374078cf_1781097332.webp", name: "Blue Skull M416", price: 72, hostedButtonId: "AW2YWBNQA5VSW" },
+        { img: "https://img.cdn1.vip/i/6a2963c9f0328_1781097417.webp", name: "Pink M416", price: 72, hostedButtonId: "8FAVZV5BT67TS" }
     ];
 
     // 渲染商品卡片
@@ -473,7 +515,7 @@
             if (container.children.length > 0 && container.querySelector('iframe')) continue;
             try {
                 paypal.HostedButtons({ hostedButtonId: p.hostedButtonId }).render(`#${containerId}`)
-                    .catch(err => { container.innerHTML = '<div style="color:#ffb347; font-size:12px; text-align:center;">Retry Button</div>'; });
+                    .catch(() => { container.innerHTML = '<div style="color:#ffb347; font-size:12px; text-align:center;">Retry Button</div>'; });
             } catch(e) { console.warn(e); }
         }
     }
@@ -497,12 +539,28 @@
         setTimeout(finalCheck, 1000);
     });
 
-    // WhatsApp 点击跳转 (客服号码占位，可自行替换)
-    const waFloat = document.querySelector('.whatsapp-float');
-    if(waFloat) {
-        waFloat.addEventListener('click', (e) => {
-            if(e.target.closest('.hover-popimg')) return;
+    // WhatsApp 跳转
+    const whatsappBtn = document.getElementById('whatsappBtn');
+    if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', (e) => {
+            if (e.target.closest('.hover-popimg')) return;
             window.open('https://wa.me/8618862632097', '_blank');
+        });
+    }
+
+    // TikTok 跳转
+    const tiktokBtn = document.getElementById('tiktokBtn');
+    if (tiktokBtn) {
+        tiktokBtn.addEventListener('click', () => {
+            window.open('https://www.tiktok.com/@popcar83?_r=1&_t=ZS-975y7nr10LM', '_blank');
+        });
+    }
+
+    // YouTube 跳转
+    const youtubeBtn = document.getElementById('youtubeBtn');
+    if (youtubeBtn) {
+        youtubeBtn.addEventListener('click', () => {
+            window.open('https://www.youtube.com/@mikybaby-1', '_blank');
         });
     }
 </script>
