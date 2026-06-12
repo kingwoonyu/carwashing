@@ -49,17 +49,19 @@
             margin-top: 20px;
             box-shadow: 0 25px 40px -15px rgba(0, 0, 0, 0.6);
             transition: transform 0.3s ease;
+            aspect-ratio: 16 / 9;
+            background: #0b0d14;
         }
         .hero:hover {
             transform: translateY(-3px);
         }
         .hero img {
             width: 100%;
-            height: auto;
-            max-height: 420px;
-            object-fit: cover;
+            height: 100%;
+            object-fit: contain;
             display: block;
             transition: transform 0.5s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            background: #0b0d14;
         }
         .hero:hover img {
             transform: scale(1.02);
@@ -353,9 +355,9 @@
 <div class="container">
     <!-- Banner 区 -->
     <div class="hero">
-        <img src="https://img.cdn1.vip/i/6a2966f4b347e_1781098228.webp" 
+        <img src="https://img.cdn1.vip/i/6a2bfc266dc46_1781267494.webp" 
              alt="Car Wash Equipment Warehouse Main Visual" 
-             onerror="this.onerror=null;this.src='https://placehold.co/1600x420/1a1e2a/FACC15?text=Elite+Armory+Banner';">
+             onerror="this.onerror=null;this.src='https://placehold.co/1600x900/1a1e2a/FACC15?text=Elite+Armory+Banner';">
         <div class="hero-overlay">
             <h1>PRECISION GEAR</h1>
             <p>Limited Edition Finish · PayPal Express Checkout</p>
