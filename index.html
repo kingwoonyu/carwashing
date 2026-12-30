@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Car Wash Equipment Library | Car Wash Gun Skins · Limited Edition Collection</title>
+    <link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
     <link rel="canonical" href="https://carwashing.xyz/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Car Wash Equipment Library">
@@ -515,6 +516,7 @@
     <div class="hero">
         <img src="images/hero.webp" 
              alt="Car Wash Equipment Warehouse Main Visual" 
+             width="1600" height="900" decoding="async" fetchpriority="high"
              onerror="this.onerror=null;this.src='https://placehold.co/1600x900/1a1e2a/FACC15?text=Elite+Armory+Banner';">
         <div class="hero-overlay">
             <h1>PRECISION GEAR</h1>
@@ -652,7 +654,7 @@
                 cardsHtml += `
                 <div class="product-card reveal">
                     <a class="card-img" href="product/${p.slug}.html" aria-label="${escapeHtml(p.name)}">
-                        <img src="${p.img.replace('images/', 'images/card/')}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/300x200/202430/FACC15?text=Preview+Error'">
+                        <img src="${p.img.replace('images/', 'images/card/')}" alt="${p.name}" width="400" height="400" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/300x200/202430/FACC15?text=Preview+Error'">
                     </a>
                     <div class="card-info">
                         <div class="product-title"><a class="title-link" href="product/${p.slug}.html">${escapeHtml(p.name)}</a></div>
