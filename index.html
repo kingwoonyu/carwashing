@@ -4,6 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Car Wash Equipment Library | Car Wash Gun Skins · Limited Edition Collection</title>
+    <link rel="canonical" href="https://carwashing.xyz/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Car Wash Equipment Library">
+    <meta property="og:title" content="Car Wash Equipment Library | Car Wash Gun Skins · Limited Edition Collection">
+    <meta property="og:description" content="Limited edition car wash gun skins. USD 49-76, 3/8 quick connector included. Order instantly on WhatsApp.">
+    <meta property="og:url" content="https://carwashing.xyz/">
+    <meta property="og:image" content="https://carwashing.xyz/images/hero.webp">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- 引入Google Fonts提升现代感 -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- Font Awesome 6 免费图标库 -->
@@ -36,7 +44,7 @@
             width: 100%;
             height: 140%;
             z-index: -3;
-            background-image: url('https://aka.doubaocdn.com/s/G1S5e5pRNH');
+            background-image: url('images/bg.webp');
             background-size: cover;
             background-position: center center;
             background-repeat: no-repeat;
@@ -505,7 +513,7 @@
 
 <div class="container">
     <div class="hero">
-        <img src="https://aka.doubaocdn.com/s/eRoOVr1XOf" 
+        <img src="images/hero.webp" 
              alt="Car Wash Equipment Warehouse Main Visual" 
              onerror="this.onerror=null;this.src='https://placehold.co/1600x900/1a1e2a/FACC15?text=Elite+Armory+Banner';">
         <div class="hero-overlay">
@@ -534,7 +542,7 @@
     <div class="float-btn btn-wa" id="whatsappBtn">
         <i class="fab fa-whatsapp"></i>
         <div class="hover-popimg">
-            <img src="https://aka.doubaocdn.com/s/31aTwAx8SP" 
+            <img src="images/whatsapp-qr.webp" 
                  alt="Contact Customer Service Pop-up"
                  onerror="this.src='https://placehold.co/180x180/25D366/white?text=WhatsApp+Support'">
         </div>
@@ -559,46 +567,46 @@
 <script>
     // 商品数据 (37款皮肤) - 图片已托管到公共 CDN，外链地址见 image-hosting-map.json
     const productsData = [
-        { img: "https://aka.doubaocdn.com/s/TiMLBJaF5W", slug: "m416-skull-camo", name: "M416 - Skull Camo", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/ZIjrLZ7pnj", slug: "m416-red-graffiti", name: "M416 - Red Graffiti", price: 59 },
-        { img: "https://aka.doubaocdn.com/s/9Fgyc0s1Vv", slug: "m416-blue-graffiti", name: "M416 - Blue Graffiti", price: 59 },
-        { img: "https://aka.doubaocdn.com/s/NzfUtWy0eH", slug: "mini-mp5-clown", name: "Mini MP5 - Clown", price: 49 },
-        { img: "https://aka.doubaocdn.com/s/mPW2z1zP25", slug: "mini-mp5-pink", name: "Mini MP5 - Pink", price: 49 },
-        { img: "https://aka.doubaocdn.com/s/wtBquIQEIr", slug: "mini-mp5-green-white", name: "Mini MP5 - Green & White", price: 49 },
-        { img: "https://aka.doubaocdn.com/s/SF0lkcnQ9U", slug: "mini-mp5-red-white", name: "Mini MP5 - Red & White", price: 49 },
-        { img: "https://aka.doubaocdn.com/s/0OMvBlWKYi", slug: "mp5-purple-graffiti", name: "MP5 - Purple Graffiti", price: 57 },
-        { img: "https://aka.doubaocdn.com/s/wPpn5Ysp7R", slug: "mp5-yellow-clown", name: "MP5 - Yellow Clown", price: 57 },
-        { img: "https://aka.doubaocdn.com/s/AZjLHDYOt5", slug: "mp5-red-graffiti", name: "MP5 - Red Graffiti", price: 57 },
-        { img: "https://aka.doubaocdn.com/s/smmhscswmX", slug: "tec9-gold", name: "Golden TEC9", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/0GREevlrFZ", slug: "ak47-blue-graffiti", name: "AK47 - Blue Graffiti", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/euDj7uh4wk", slug: "mp9-classic-paint", name: "MP9 - Classic Paint", price: 54 },
-        { img: "https://aka.doubaocdn.com/s/JMjwpfsJnA", slug: "arp9-blue-gradient", name: "ARP9 - Blue Gradient", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/JZBkLLtnhm", slug: "m249-capybara", name: "M249 - Capybara", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/qpbYn0O1Ap", slug: "awm-camouflage", name: "Camouflage AWM", price: 76 },
-        { img: "https://aka.doubaocdn.com/s/Kn5kNyVgnx", slug: "tec9-silver", name: "Silver TEC9", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/m5SUj6WtiN", slug: "type95-chameleon", name: "Type 95 - Chameleon", price: 65 },
-        { img: "https://aka.doubaocdn.com/s/qUYyAniSFT", slug: "type95-carbon-fiber", name: "Type 95 - Carbon Fiber", price: 65 },
-        { img: "https://aka.doubaocdn.com/s/YMBYmqO23f", slug: "m249-ice-fire", name: "M249 - Ice & Fire", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/Wo1EUAsM8l", slug: "mp9-future-warrior", name: "Future Warrior MP9", price: 54 },
-        { img: "https://aka.doubaocdn.com/s/FjkGKCKFL8", slug: "awm-original", name: "Original AWM", price: 76 },
-        { img: "https://aka.doubaocdn.com/s/MxuQEdQWS4", slug: "arp9-ghost-rider", name: "ARP9 - Ghost Rider", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/pLLht2UKwi", slug: "type95-sand", name: "Type 95 - Sand Color", price: 65 },
-        { img: "https://aka.doubaocdn.com/s/2JLwnqx5IS", slug: "arp9-purple-gradient", name: "Purple Gradient ARP9", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/qJzz8wKuoa", slug: "ak47-gold", name: "AK47 - Gold", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/ue8LF6lcHi", slug: "ak47-pink", name: "AK47 - Pink", price: 55 },
-        { img: "https://aka.doubaocdn.com/s/D23wtGlmeS", slug: "arp9-spray-warrior", name: "Spray Warrior ARP9", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/3HT4YRDK0o", slug: "slr-transparent", name: "Transparent SLR", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/SwgfRYBV15", slug: "slr-black-transparent", name: "Black Transparent SLR", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/QEvrnUuLVT", slug: "arp9-poker-lady", name: "Poker Lady ARP9", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/AW3exWYUSl", slug: "galil-gray", name: "Galil - Gray", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/NCWLzDHCIR", slug: "galil-black", name: "Galil - Black", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/63x4dZVPZ1", slug: "m416-skull-red", name: "Red Skull M416", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/1y59IFwYM7", slug: "mp9-star-messenger", name: "MP9 - Star Messenger", price: 62 },
-        { img: "https://aka.doubaocdn.com/s/Q7PK6gVFAa", slug: "m416-skull-blue", name: "Blue Skull M416", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/AQVnjvhRTW", slug: "m416-pink", name: "Pink M416", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/GUktyn35kE", slug: "tec9-gundam", name: "TEC9 - Gundam", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/WwVNK9Mwrd", slug: "tec9-forbidden-girl", name: "TEC9 - Forbidden Girl", price: 72 },
-        { img: "https://aka.doubaocdn.com/s/ID0nG6n5XI", slug: "groza-gundam", name: "Groza - Gundam", price: 75 }
+        { img: "images/m416-skull-camo.webp", slug: "m416-skull-camo", name: "M416 - Skull Camo", price: 72 },
+        { img: "images/m416-red-graffiti.webp", slug: "m416-red-graffiti", name: "M416 - Red Graffiti", price: 59 },
+        { img: "images/m416-blue-graffiti.webp", slug: "m416-blue-graffiti", name: "M416 - Blue Graffiti", price: 59 },
+        { img: "images/mini-mp5-clown.webp", slug: "mini-mp5-clown", name: "Mini MP5 - Clown", price: 49 },
+        { img: "images/mini-mp5-pink.webp", slug: "mini-mp5-pink", name: "Mini MP5 - Pink", price: 49 },
+        { img: "images/mini-mp5-green-white.webp", slug: "mini-mp5-green-white", name: "Mini MP5 - Green & White", price: 49 },
+        { img: "images/mini-mp5-red-white.webp", slug: "mini-mp5-red-white", name: "Mini MP5 - Red & White", price: 49 },
+        { img: "images/mp5-purple-graffiti.webp", slug: "mp5-purple-graffiti", name: "MP5 - Purple Graffiti", price: 57 },
+        { img: "images/mp5-yellow-clown.webp", slug: "mp5-yellow-clown", name: "MP5 - Yellow Clown", price: 57 },
+        { img: "images/mp5-red-graffiti.webp", slug: "mp5-red-graffiti", name: "MP5 - Red Graffiti", price: 57 },
+        { img: "images/tec9-gold.webp", slug: "tec9-gold", name: "Golden TEC9", price: 72 },
+        { img: "images/ak47-blue-graffiti.webp", slug: "ak47-blue-graffiti", name: "AK47 - Blue Graffiti", price: 72 },
+        { img: "images/mp9-classic-paint.webp", slug: "mp9-classic-paint", name: "MP9 - Classic Paint", price: 54 },
+        { img: "images/arp9-blue-gradient.webp", slug: "arp9-blue-gradient", name: "ARP9 - Blue Gradient", price: 72 },
+        { img: "images/m249-capybara.webp", slug: "m249-capybara", name: "M249 - Capybara", price: 72 },
+        { img: "images/awm-camouflage.webp", slug: "awm-camouflage", name: "Camouflage AWM", price: 76 },
+        { img: "images/tec9-silver.webp", slug: "tec9-silver", name: "Silver TEC9", price: 72 },
+        { img: "images/type95-chameleon.webp", slug: "type95-chameleon", name: "Type 95 - Chameleon", price: 65 },
+        { img: "images/type95-carbon-fiber.webp", slug: "type95-carbon-fiber", name: "Type 95 - Carbon Fiber", price: 65 },
+        { img: "images/m249-ice-fire.webp", slug: "m249-ice-fire", name: "M249 - Ice & Fire", price: 72 },
+        { img: "images/mp9-future-warrior.webp", slug: "mp9-future-warrior", name: "Future Warrior MP9", price: 54 },
+        { img: "images/awm-original.webp", slug: "awm-original", name: "Original AWM", price: 76 },
+        { img: "images/arp9-ghost-rider.webp", slug: "arp9-ghost-rider", name: "ARP9 - Ghost Rider", price: 72 },
+        { img: "images/type95-sand.webp", slug: "type95-sand", name: "Type 95 - Sand Color", price: 65 },
+        { img: "images/arp9-purple-gradient.webp", slug: "arp9-purple-gradient", name: "Purple Gradient ARP9", price: 72 },
+        { img: "images/ak47-gold.webp", slug: "ak47-gold", name: "AK47 - Gold", price: 72 },
+        { img: "images/ak47-pink.webp", slug: "ak47-pink", name: "AK47 - Pink", price: 55 },
+        { img: "images/arp9-spray-warrior.webp", slug: "arp9-spray-warrior", name: "Spray Warrior ARP9", price: 72 },
+        { img: "images/slr-transparent.webp", slug: "slr-transparent", name: "Transparent SLR", price: 72 },
+        { img: "images/slr-black-transparent.webp", slug: "slr-black-transparent", name: "Black Transparent SLR", price: 72 },
+        { img: "images/arp9-poker-lady.webp", slug: "arp9-poker-lady", name: "Poker Lady ARP9", price: 72 },
+        { img: "images/galil-gray.webp", slug: "galil-gray", name: "Galil - Gray", price: 72 },
+        { img: "images/galil-black.webp", slug: "galil-black", name: "Galil - Black", price: 72 },
+        { img: "images/m416-skull-red.webp", slug: "m416-skull-red", name: "Red Skull M416", price: 72 },
+        { img: "images/mp9-star-messenger.webp", slug: "mp9-star-messenger", name: "MP9 - Star Messenger", price: 62 },
+        { img: "images/m416-skull-blue.webp", slug: "m416-skull-blue", name: "Blue Skull M416", price: 72 },
+        { img: "images/m416-pink.webp", slug: "m416-pink", name: "Pink M416", price: 72 },
+        { img: "images/tec9-gundam.webp", slug: "tec9-gundam", name: "TEC9 - Gundam", price: 72 },
+        { img: "images/tec9-forbidden-girl.webp", slug: "tec9-forbidden-girl", name: "TEC9 - Forbidden Girl", price: 72 },
+        { img: "images/groza-gundam.webp", slug: "groza-gundam", name: "Groza - Gundam", price: 75 }
     ];
 
     // 枪型分组顺序：同型号排在一起
@@ -644,7 +652,7 @@
                 cardsHtml += `
                 <div class="product-card reveal">
                     <a class="card-img" href="product/${p.slug}.html" aria-label="${escapeHtml(p.name)}">
-                        <img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/300x200/202430/FACC15?text=Preview+Error'">
+                        <img src="${p.img.replace('images/', 'images/card/')}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/300x200/202430/FACC15?text=Preview+Error'">
                     </a>
                     <div class="card-info">
                         <div class="product-title"><a class="title-link" href="product/${p.slug}.html">${escapeHtml(p.name)}</a></div>
